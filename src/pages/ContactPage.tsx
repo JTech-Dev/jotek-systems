@@ -26,7 +26,7 @@ export function ContactPage() {
         <section className="px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-32">
           <div className="mx-auto max-w-4xl 2xl:max-w-5xl">
             <div
-              className={`rounded-3xl border p-8 sm:p-10 lg:p-12 2xl:p-14 ${
+              className={`rounded-3xl border p-8 text-center sm:p-10 lg:p-12 2xl:p-14 ${
                 isDark
                   ? "border-slate-800 bg-slate-900/50"
                   : "border-slate-200 bg-white"
@@ -41,7 +41,7 @@ export function ContactPage() {
               </h2>
 
               <p
-                className={`mt-4 max-w-2xl leading-7 ${
+                className={`mx-auto mt-4 max-w-2xl leading-7 ${
                   isDark ? "text-slate-300" : "text-slate-600"
                 }`}
               >

@@ -21,7 +21,7 @@ export function ContactSection() {
               : "border-slate-200 bg-white"
           }`}
         >
-          <div className="relative z-10 max-w-3xl">
+          <div className="relative z-10 mx-auto max-w-3xl text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-blue-500 sm:text-sm sm:tracking-[0.25em] dark:text-blue-400">
               {t.contact.eyebrow}
             </p>
@@ -31,7 +31,7 @@ export function ContactSection() {
             </h2>
 
             <p
-              className={`mt-6 max-w-2xl text-base leading-7 sm:text-lg sm:leading-8 ${
+              className={`mx-auto mt-6 max-w-2xl text-base leading-7 sm:text-lg sm:leading-8 ${
                 isDark ? "text-slate-300" : "text-slate-600"
               }`}
             >

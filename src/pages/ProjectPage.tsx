@@ -48,42 +48,49 @@ export function ProjectPage() {
     <main>
       {/* Hero */}
       <SectionSurface variant="hero">
-        <section className="px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-          <div className="mx-auto max-w-7xl">
-            <Link
-              to="/#projects"
-              className={`inline-flex items-center text-sm font-semibold transition-colors ${
-                isDark
-                  ? "text-slate-400 hover:text-white"
-                  : "text-slate-500 hover:text-slate-950"
-              }`}
-            >
-              <ArrowLeft className="mr-2 h-4 w-4" aria-hidden="true" />
-              {t.projectPage.backToProjects}
-            </Link>
+        <section className="relative isolate overflow-hidden px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+          {/* Dynamic project background */}
+          <div
+            className="pointer-events-none absolute -inset-4 -z-20 bg-cover bg-center opacity-30 blur-[2px] dark:opacity-35"
+            style={{
+              backgroundImage: `url('${project.background}')`,
+            }}
+            aria-hidden="true"
+          />
 
-            <div className="mt-12 grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
-              <div className="max-w-4xl">
+          {/* Theme-aware overlay */}
+          <div
+            className={`pointer-events-none absolute inset-0 -z-10 ${
+              isDark
+                ? "bg-gradient-to-b from-slate-950/65 via-slate-950/80 to-slate-950/95"
+                : "bg-gradient-to-b from-white/75 via-slate-100/85 to-slate-100/95"
+            }`}
+            aria-hidden="true"
+          />
+
+          <div className="mx-auto max-w-7xl">
+            <div className="mx-auto flex max-w-4xl flex-col items-center gap-8 text-center">
+              <div className="flex max-w-4xl flex-col items-center">
                 <ProjectLogo
                   src={project.logo}
                   name={project.name}
                   size="large"
                 />
 
-                <div className="mt-8 flex flex-wrap items-center gap-3">
-                  <h1 className="text-4xl font-bold tracking-tight sm:text-6xl lg:text-7xl">
-                    {project.name}
-                  </h1>
-
-                  <ProjectStatusBadge status={project.status} />
-                </div>
+                <h1 className="mt-8 text-4xl font-bold tracking-tight sm:text-6xl lg:text-7xl">
+                  {project.name}
+                </h1>
 
                 <p className="mt-5 text-lg font-semibold text-blue-500 sm:text-xl dark:text-blue-400">
                   {project.shortDescription[language]}
                 </p>
 
+                <div className="mt-4 flex justify-center">
+                  <ProjectStatusBadge status={project.status} />
+                </div>
+
                 <p
-                  className={`mt-6 max-w-3xl text-base leading-7 sm:text-lg sm:leading-8 ${
+                  className={`mx-auto mt-6 max-w-3xl text-base leading-7 sm:text-lg sm:leading-8 ${
                     isDark ? "text-slate-300" : "text-slate-600"
                   }`}
                 >

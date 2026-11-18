@@ -58,7 +58,7 @@ export function AboutPage() {
       <SectionSurface>
         <section className="px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-32">
           <div className="mx-auto max-w-7xl 2xl:max-w-[1600px]">
-            <div className="max-w-3xl">
+            <div className="mx-auto max-w-3xl text-center">
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-blue-500 sm:text-sm sm:tracking-[0.25em] dark:text-blue-400">
                 {t.aboutPage.philosophy.eyebrow}
               </p>

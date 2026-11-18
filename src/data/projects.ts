@@ -22,6 +22,7 @@ export type Project = {
   about: LocalizedText;
   website: string;
   logo: string;
+  background: string;
   platforms: string[];
   features: ProjectFeature[];
   screenshots: string[];
@@ -46,6 +47,7 @@ export const projects: Project[] = [
     },
     website: "https://macroit.fit",
     logo: "/images/projects/macroit/macroit-logo.png",
+    background: "/images/projects/macroit/macroit-background.jpg",
     platforms: ["iPhone", "Apple Watch"],
     features: [
       {
@@ -141,6 +143,7 @@ export const projects: Project[] = [
     },
     website: "https://teccio.app",
     logo: "/images/projects/teccio/teccio-logo.png",
+    background: "/images/projects/teccio/teccio-background.png",
     platforms: ["Web"],
     features: [
       {
@@ -244,6 +247,7 @@ export const projects: Project[] = [
     website: "https://dinage.app",
 
     logo: "/images/projects/dinage/dinage-logo.png",
+    background: "/images/projects/dinage/dinage-background.jpg",
 
     platforms: ["Web"],
 
