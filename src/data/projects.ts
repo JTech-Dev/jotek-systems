@@ -128,7 +128,7 @@ export const projects: Project[] = [
   {
     id: "teccio",
     name: "Teccio",
-    status: "beta",
+    status: "available",
     shortDescription: {
       en: "Plan once. Publish all week.",
       es: "Planifica una vez. Publica toda la semana.",
